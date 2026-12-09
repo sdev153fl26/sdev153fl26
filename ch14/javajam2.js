@@ -8,7 +8,6 @@ document.getElementById("mySubmit2").onclick = function() {
       newLabel.textContent = myPrice;
       // Append the label and a line break to the area below
       outputArea.appendChild(newLabel);
-   //   outputArea.appendChild(document.createElement("br"));
 }
 
 function validateForm() {
